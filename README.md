@@ -1,0 +1,2 @@
+# Hack
+Auxílio de mira
